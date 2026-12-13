@@ -1,0 +1,10 @@
+{
+  "name": "node-web-8080",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTTP app on port 8080 with a VLESS WebSocket path and a base64 subscription",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
